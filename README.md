@@ -1,6 +1,6 @@
 # TimegrapherWebHost
 
-Static site hosting the public pages for the **Timegrapher** iOS app, served via GitHub Pages.
+Static site hosting the public pages for the **JC Timegrapher** iOS app, served via GitHub Pages.
 
 **Live URL:** https://audiogearswentai.github.io/TimegrapherWebHost/
 
